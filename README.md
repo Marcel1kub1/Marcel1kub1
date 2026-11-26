@@ -22,7 +22,5 @@ I create Discord bots, dashboards, automation, and practical web tools.
 └─$ echo $CURRENT_FOCUS
 Discord bots • Dashboards • Full-stack development • Automation
 
-└─$ status
-[■■■■■■■■■■■■■■■■■■■■] online and building
 
 
