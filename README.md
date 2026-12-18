@@ -7,7 +7,7 @@
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=Marcel1kub1&style=flat-square&color=00ff9c&label=PROFILE+VIEWS" alt="Profile views" />
-
+<img src='https://www.gitclear.com/snap_changelogs/b02dd34c-b375-42b5-a1c0-bbfaac42917b.png' />
 </div>
 
 ```text
