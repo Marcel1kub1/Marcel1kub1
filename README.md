@@ -7,7 +7,7 @@
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=Marcel1kub1&style=flat-square&color=00ff9c&label=PROFILE+VIEWS" alt="Profile views" />
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Marcel1kub1&layout=compact)
+
 </div>
 
 ```text
